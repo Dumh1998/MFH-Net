@@ -1,12 +1,10 @@
 ## Overview
 
-**[2026-11-26]**  We are delighted to share that our paper, **"[MFH-Net: The First Modality-Frequency-Hierarchical Progressive Fusion Network for Optical-SAR Multimodal Flood Inundation Extraction](https://ieeexplore.ieee.org/document/11816472/authors#authors)"**, has been successfully accepted by the **IEEE Transactions on Geoscience and Remote Sensing (TGRS 2026)!** 🎉🎉🎉
-
-**[2025-11-10]**  **We have officially released our core code and dataset for public access**.🔥🔥🔥
+**[2026-11-26]**  We are delighted to share that our paper, **"[MFH-Net: The First Modality-Frequency-Hierarchical Progressive Fusion Network for Optical-SAR Multimodal Flood Inundation Extraction](https://ieeexplore.ieee.org/document/11816472)"**, has been successfully accepted by the **IEEE Transactions on Geoscience and Remote Sensing (TGRS 2026)!** 🎉🎉🎉
 
 
 ## AWCA-Net
-![Figure3](https://github.com/user-attachments/assets/bd3de163-3feb-4b41-a2ff-5fb6e8eee00a)
+![Figure3](https://github.com/user-attachments/assets/b610051c-aeae-474a-9e54-fb53b16ea421)
 
 
 ## Data Structure
