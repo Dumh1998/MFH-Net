@@ -3,7 +3,7 @@
 **[2026-11-26]**  We are delighted to share that our paper, **"[MFH-Net: The First Modality-Frequency-Hierarchical Progressive Fusion Network for Optical-SAR Multimodal Flood Inundation Extraction](https://ieeexplore.ieee.org/document/11816472)"**, has been successfully accepted by the **IEEE Transactions on Geoscience and Remote Sensing (TGRS 2026)!** 🎉🎉🎉
 
 
-## AWCA-Net
+## MFH-Net
 ![Figure3](https://github.com/user-attachments/assets/b610051c-aeae-474a-9e54-fb53b16ea421)
 
 
